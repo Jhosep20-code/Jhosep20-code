@@ -2,84 +2,51 @@
 
 # Jhosep Yachi
 
-**Desarrollador Full Stack** · TypeScript · React · Next.js · Python
+**Full Stack Developer**
 
-Construyo sistemas de gestión empresarial de principio a fin —<br>
-del proceso en papel al software en producción.
+Del proceso en papel al software en producción.
 
-<br>
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+`TypeScript` · `React` · `Next.js` · `Python` · `PostgreSQL` · `Cloudflare`
 
 </div>
 
-<br>
+---
 
-## Sobre mí
+Egresado de Ingeniería de Sistemas (UTP) · Becado por excelencia académica
+**🏆 1.er puesto — Feria Tecnológica UTP 2026-II**
 
-Egresado de Ingeniería de Sistemas e Informática en la UTP, becado por excelencia académica y **primer puesto en la Feria Tecnológica UTP 2026-II**.
+Construyo sistemas de gestión empresarial de extremo a extremo: levanto el proceso con el usuario, diseño la arquitectura y el modelo de datos, desarrollo frontend y backend, pruebo y despliego.
 
-Trabajo el ciclo completo: levanto el proceso con el usuario, diseño la arquitectura y el modelo de datos, construyo frontend y backend, pruebo y despliego. Me interesa entender el negocio detrás del software tanto como el código.
-
-Uso IA como parte de mi flujo de desarrollo —para construir, depurar y probar— con el criterio de revisar y entender todo lo que entrego.
-
-<br>
+---
 
 ## Proyectos
 
-### CampusPulse360 · 🏆 1.er puesto — Feria Tecnológica UTP 2026-II
-Plataforma de gestión universitaria con gemelo digital 3D, IoT, IA generativa y automatización RPA.
-`TypeScript` `IA generativa` `IoT` `RPA`
+| | Proyecto | Stack |
+|---|---|---|
+| 🏆 | **[CampusPulse360](https://github.com/Jhosep20-code/CampusPulse360)** — Gestión universitaria con gemelo digital 3D, IoT, IA generativa y RPA | `TypeScript` `IA` `IoT` |
+| ⚡ | **[JN Reclamaciones](https://github.com/Jhosep20-code/jn-reclamaciones)** — Libro de Reclamaciones multisede, serverless en el edge | `Cloudflare Workers` `D1` |
+| 🛒 | **[Comercia POS SaaS](https://github.com/Jhosep20-code/comercia-pos-saas)** — Punto de venta e inventarios como servicio | `TypeScript` `React` |
+| 🌷 | **[Sistema Florería](https://github.com/Jhosep20-code/sistema-floreria)** — POS e inventarios **en producción**, uso diario real | `Next.js` `PostgreSQL` |
+| ❄️ | **[Cadena de Frío](https://github.com/Jhosep20-code/Cadena-frio-monitoreo)** — Pipeline CI/CD para monitoreo de temperatura | `Python` `CI/CD` |
+| 📊 | **[Portfolio Analyst](https://github.com/Jhosep20-code/portfolio-analyst)** — Análisis de datos financieros con validación automática | `Python` `Pandas` |
 
-### JN Reclamaciones
-Libro de Reclamaciones Virtual multisede sobre arquitectura serverless, desplegado en el edge.
-`TypeScript` `Cloudflare Workers` `D1`
-
-### Comercia POS SaaS
-Punto de venta e inventarios como servicio, multi-negocio.
-`TypeScript` `React` `PostgreSQL`
-
-### Sistema Florería
-Sistema de gestión con POS e inventarios **en producción**, en uso diario real por el cliente.
-`TypeScript` `Next.js` `PostgreSQL`
-
-### Cadena de Frío — Monitoreo
-Pipeline de integración y entrega continua para el monitoreo de cadena de frío.
-`Python` `CI/CD`
-
-### Portfolio Analyst
-Procesamiento y análisis de datos financieros con validación automática de resultados.
-`Python` `Pandas`
-
-<br>
+---
 
 ## Stack
 
-**Frontend** — TypeScript, React, Next.js, HTML5, CSS3
-**Backend** — Node.js, Python, APIs REST, arquitectura serverless
-**Datos** — PostgreSQL, MySQL, SQL Server, Cloudflare D1
-**Infraestructura** — Docker, Linux, CI/CD, Vercel, Cloudflare Workers
-**Automatización** — n8n, procesos ETL, APIs de modelos de IA, RPA
+| | |
+|---|---|
+| **Frontend** | TypeScript · React · Next.js · HTML5 · CSS3 |
+| **Backend** | Node.js · Python · APIs REST · Serverless |
+| **Datos** | PostgreSQL · MySQL · SQL Server · Cloudflare D1 |
+| **Infra** | Docker · Linux · CI/CD · Vercel · Cloudflare Workers |
+| **Automatización** | n8n · ETL · APIs de modelos de IA · RPA |
 
-<br>
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Jhosep20-code&show_icons=true&hide_border=true&theme=transparent&hide_title=true)
-
-</div>
-
-<br>
+---
 
 <div align="center">
 
-**Disponible para proyectos y posiciones full stack**
+**Disponible para posiciones full stack y proyectos freelance**
 
 [jyachigarcia@gmail.com](mailto:jyachigarcia@gmail.com) · Huancayo, Perú
 
