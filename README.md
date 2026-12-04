@@ -2,7 +2,7 @@
 
 <br>
 
-# JHOSEP YACHI
+# JHOSEP MICHAEL YACHI GARCIA
 
 ### Full Stack Developer
 
