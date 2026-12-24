@@ -29,7 +29,7 @@
 
 Egresado de **Ingeniería de Sistemas e Informática** (Universidad Tecnológica del Perú), becado por excelencia académica.
 
-Construyo sistemas de gestión empresarial de extremo a extremo: levanto el proceso con el usuario, diseño la arquitectura y el modelo de datos, desarrollo frontend y backend, pruebo y despliego. Uso IA como parte del flujo de desarrollo, con el criterio de revisar y entender todo lo que entrego.
+Construyo sistemas de gestión empresarial de extremo a extremo: levanto el proceso con el usuario, diseño la arquitectura y el modelo de datos, desarrollo frontend y backend, pruebo y despliego.
 
 <br>
 
@@ -61,12 +61,12 @@ Libro de Reclamaciones Virtual multisede con **arquitectura serverless** despleg
 <tr>
 <td width="50%" valign="top">
 
-### 🌷 Sistema Florería
-POS e inventarios **en producción**, en uso diario real por el cliente.
+### 🌷 Amor en Pétalos
+Sistema para florerías: caja, inventario por lotes, entregas y reportes. Proyecto propio, **con demo**.
 
 `Next.js` `TypeScript` `PostgreSQL`
 
-**[Ver repositorio →](https://github.com/Jhosep20-code/sistema-floreria)**
+**[Abrir demo →](https://sistema-floreria.vercel.app)** · **[Ver repositorio →](https://github.com/Jhosep20-code/amor-en-petalos)**
 
 </td>
 <td width="50%" valign="top">
